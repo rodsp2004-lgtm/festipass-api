@@ -1,0 +1,282 @@
+{
+  "version": "2027.1-nube",
+  "actualizado": "2026-12-10T09:00:00-05:00",
+  "eventos": [
+    {
+      "id": "EVT-001",
+      "nombre": "Lima Sound Fest 2027",
+      "categoria": "Festival",
+      "descripcion": "El festival de verano más grande de la costa: dos escenarios, food trucks y más de diez horas de música en vivo frente al mar.",
+      "artistas": [
+        "Los Cóndores Eléctricos",
+        "Luna Quechua",
+        "Brisa del Sur",
+        "DJ Pacífico"
+      ],
+      "fecha": "2027-01-23T16:00:00-05:00",
+      "aperturaPuertas": "14:00",
+      "lugar": "Explanada Costa Verde",
+      "direccion": "Circuito de Playas, San Miguel, Lima",
+      "imagenURL": "https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?w=900&q=70&auto=format&fit=crop",
+      "capacidad": 5000,
+      "entradas": [
+        {
+          "codigo": "FP-001-0001",
+          "titular": "Ana Torres",
+          "tipo": "General",
+          "puerta": "A"
+        },
+        {
+          "codigo": "FP-001-0002",
+          "titular": "Luis Ramírez",
+          "tipo": "General",
+          "puerta": "A"
+        },
+        {
+          "codigo": "FP-001-0003",
+          "titular": "María Quispe",
+          "tipo": "VIP",
+          "puerta": "B"
+        },
+        {
+          "codigo": "FP-001-0004",
+          "titular": "Carlos Mendoza",
+          "tipo": "General",
+          "puerta": "A"
+        },
+        {
+          "codigo": "FP-001-0005",
+          "titular": "Lucía Flores",
+          "tipo": "Backstage",
+          "puerta": "C"
+        },
+        {
+          "codigo": "FP-001-0006",
+          "titular": "Diego Huamán",
+          "tipo": "VIP",
+          "puerta": "B"
+        }
+      ]
+    },
+    {
+      "id": "EVT-002",
+      "nombre": "Noche de Rock Andino",
+      "categoria": "Rock",
+      "descripcion": "Guitarras eléctricas y zampoñas en una noche que fusiona el rock con los sonidos de los Andes.",
+      "artistas": [
+        "Apu Rock",
+        "Tormenta de Altura",
+        "Los Huaynos Pesados"
+      ],
+      "fecha": "2027-02-06T20:00:00-05:00",
+      "aperturaPuertas": "18:30",
+      "lugar": "Parque de la Exposición",
+      "direccion": "Av. 28 de Julio s/n, Cercado de Lima",
+      "imagenURL": "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=900&q=70&auto=format&fit=crop",
+      "capacidad": 2500,
+      "entradas": [
+        {
+          "codigo": "FP-002-0001",
+          "titular": "María Quispe",
+          "tipo": "General",
+          "puerta": "A"
+        },
+        {
+          "codigo": "FP-002-0002",
+          "titular": "Carlos Mendoza",
+          "tipo": "General",
+          "puerta": "A"
+        },
+        {
+          "codigo": "FP-002-0003",
+          "titular": "Lucía Flores",
+          "tipo": "VIP",
+          "puerta": "B"
+        },
+        {
+          "codigo": "FP-002-0004",
+          "titular": "Diego Huamán",
+          "tipo": "General",
+          "puerta": "A"
+        },
+        {
+          "codigo": "FP-002-0005",
+          "titular": "Valeria Castillo",
+          "tipo": "Backstage",
+          "puerta": "C"
+        },
+        {
+          "codigo": "FP-002-0006",
+          "titular": "Jorge Paredes",
+          "tipo": "VIP",
+          "puerta": "B"
+        }
+      ]
+    },
+    {
+      "id": "EVT-003",
+      "nombre": "Electro Pacífico",
+      "categoria": "Electrónica",
+      "descripcion": "Sesión electrónica al atardecer con visuales en pantallas LED y el mejor sonido house y techno de la escena local.",
+      "artistas": [
+        "Nébula",
+        "Kraken Beats",
+        "Sol de Medianoche"
+      ],
+      "fecha": "2027-02-20T17:00:00-05:00",
+      "aperturaPuertas": "15:30",
+      "lugar": "Playa Punta Hermosa",
+      "direccion": "Malecón de Punta Hermosa, Lima Sur",
+      "imagenURL": "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=900&q=70&auto=format&fit=crop",
+      "capacidad": 3000,
+      "entradas": [
+        {
+          "codigo": "FP-003-0001",
+          "titular": "Lucía Flores",
+          "tipo": "General",
+          "puerta": "A"
+        },
+        {
+          "codigo": "FP-003-0002",
+          "titular": "Diego Huamán",
+          "tipo": "General",
+          "puerta": "A"
+        },
+        {
+          "codigo": "FP-003-0003",
+          "titular": "Valeria Castillo",
+          "tipo": "VIP",
+          "puerta": "B"
+        },
+        {
+          "codigo": "FP-003-0004",
+          "titular": "Jorge Paredes",
+          "tipo": "General",
+          "puerta": "A"
+        },
+        {
+          "codigo": "FP-003-0005",
+          "titular": "Camila Rojas",
+          "tipo": "Backstage",
+          "puerta": "C"
+        },
+        {
+          "codigo": "FP-003-0006",
+          "titular": "Renato Salazar",
+          "tipo": "VIP",
+          "puerta": "B"
+        }
+      ]
+    },
+    {
+      "id": "EVT-004",
+      "nombre": "Jazz bajo las Estrellas",
+      "categoria": "Jazz",
+      "descripcion": "Una velada íntima al aire libre con cuartetos de jazz, bossa nova y fusión criolla.",
+      "artistas": [
+        "Cuarteto Barranco",
+        "Valeria Ríos Trío",
+        "Big Band Miraflores"
+      ],
+      "fecha": "2027-03-05T19:30:00-05:00",
+      "aperturaPuertas": "18:30",
+      "lugar": "Anfiteatro del Parque Central",
+      "direccion": "Parque Central, Miraflores, Lima",
+      "imagenURL": "https://images.unsplash.com/photo-1415201364774-f6f0bb35f28f?w=900&q=70&auto=format&fit=crop",
+      "capacidad": 800,
+      "entradas": [
+        {
+          "codigo": "FP-004-0001",
+          "titular": "Valeria Castillo",
+          "tipo": "General",
+          "puerta": "A"
+        },
+        {
+          "codigo": "FP-004-0002",
+          "titular": "Jorge Paredes",
+          "tipo": "General",
+          "puerta": "A"
+        },
+        {
+          "codigo": "FP-004-0003",
+          "titular": "Camila Rojas",
+          "tipo": "VIP",
+          "puerta": "B"
+        },
+        {
+          "codigo": "FP-004-0004",
+          "titular": "Renato Salazar",
+          "tipo": "General",
+          "puerta": "A"
+        },
+        {
+          "codigo": "FP-004-0005",
+          "titular": "Sofía Vargas",
+          "tipo": "Backstage",
+          "puerta": "C"
+        },
+        {
+          "codigo": "FP-004-0006",
+          "titular": "Miguel Chávez",
+          "tipo": "VIP",
+          "puerta": "B"
+        }
+      ]
+    },
+    {
+      "id": "EVT-005",
+      "nombre": "Salsa Fest Callao",
+      "categoria": "Salsa",
+      "descripcion": "Orquestas en vivo, pista de baile gigante y concurso de parejas en el puerto.",
+      "artistas": [
+        "Orquesta La Chalaca",
+        "Sabor del Puerto",
+        "Son de la Punta"
+      ],
+      "fecha": "2027-03-20T18:00:00-05:00",
+      "aperturaPuertas": "16:30",
+      "lugar": "Plaza Grau",
+      "direccion": "Plaza Grau, Callao",
+      "imagenURL": "https://images.unsplash.com/photo-1504609813442-a8924e83f76e?w=900&q=70&auto=format&fit=crop",
+      "capacidad": 4000,
+      "entradas": [
+        {
+          "codigo": "FP-005-0001",
+          "titular": "Camila Rojas",
+          "tipo": "General",
+          "puerta": "A"
+        },
+        {
+          "codigo": "FP-005-0002",
+          "titular": "Renato Salazar",
+          "tipo": "General",
+          "puerta": "A"
+        },
+        {
+          "codigo": "FP-005-0003",
+          "titular": "Sofía Vargas",
+          "tipo": "VIP",
+          "puerta": "B"
+        },
+        {
+          "codigo": "FP-005-0004",
+          "titular": "Miguel Chávez",
+          "tipo": "General",
+          "puerta": "A"
+        },
+        {
+          "codigo": "FP-005-0005",
+          "titular": "Ana Torres",
+          "tipo": "Backstage",
+          "puerta": "C"
+        },
+        {
+          "codigo": "FP-005-0006",
+          "titular": "Luis Ramírez",
+          "tipo": "VIP",
+          "puerta": "B"
+        }
+      ]
+    }
+  ]
+}
